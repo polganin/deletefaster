@@ -120,7 +120,7 @@ const DeleteAllButton: ChatBarButtonFactory = ({ isMainChat }) => {
 export default definePlugin({
     name: "deleteAllFaster",
     description: "Adds a button next to the chat bar that deletes all of your own messages in the current DM / group chat.",
-    authors: [{ name: "ahmed", id: 0n }],
+    authors: [{ name: "polganin", id: 840715819864031313n }],
 
     chatBarButton: {
         icon: TrashIcon,
